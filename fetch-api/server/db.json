@@ -1,0 +1,67 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "product_name": "Laptop Dell XPS 13",
+      "image": "https://hinhnenonline.com/wp-content/uploads/2025/02/anh-gai-kho-mong-to-7.jpg",
+      "price": 32000,
+      "quantity": 5,
+      "created_at": "2025-09-16T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "product_name": "iPhone 15 Pro",
+      "image": "https://hinhnenonline.com/wp-content/uploads/2025/02/anh-gai-kho-mong-to-8.jpg",
+      "price": 40000,
+      "quantity": 10,
+      "created_at": "2025-09-15T10:30:00Z"
+    }
+  ],
+   "students": [
+    {
+      "id": 1,
+      "student_name": "Nguyễn Văn A",
+      "email": "vana@example.com",
+      "address": "Hà Nội",
+      "phone": "0912345678",
+      "status": true,
+      "created_at": "2025-09-16T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "student_name": "Trần Thị B",
+      "email": "thib@example.com",
+      "address": "TP.HCM",
+      "phone": "0987654321",
+      "status": false,
+      "created_at": "2025-09-15T08:30:00Z"
+    },
+    {
+      "id": 3,
+      "student_name": "Lê Văn C",
+      "email": "vanc@example.com",
+      "address": "Đà Nẵng",
+      "phone": "0909123123",
+      "status": true,
+      "created_at": "2025-09-14T15:45:00Z"
+    },
+    {
+      "id": 4,
+      "student_name": "Phạm Thị D",
+      "email": "thid@example.com",
+      "address": "Cần Thơ",
+      "phone": "0978123456",
+      "status": true,
+      "created_at": "2025-09-13T11:20:00Z"
+    },
+    {
+      "id": 5,
+      "student_name": "Hoàng Văn E",
+      "email": "vane@example.com",
+      "address": "Hải Phòng",
+      "phone": "0967456123",
+      "status": false,
+      "created_at": "2025-09-12T14:00:00Z"
+    }
+  ]
+}
